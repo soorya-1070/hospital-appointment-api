@@ -6,3 +6,7 @@ dist/
 .windsurf/
 .agents/
 skills-lock.json
+.claude/
+.windsurf/
+.agents/
+skills-lock.json
